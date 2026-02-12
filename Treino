@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Treino 30D - Corpo em Casa</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#111;
+color:#fff;
+text-align:center;
+}
+
+header{
+background:#ff3c00;
+padding:20px;
+font-size:22px;
+font-weight:bold;
+}
+
+.section{
+padding:20px;
+display:none;
+}
+
+button{
+background:#ff3c00;
+color:white;
+border:none;
+padding:15px;
+margin:10px;
+width:80%;
+font-size:16px;
+border-radius:8px;
+}
+
+button:hover{
+background:#ff5e2b;
+}
+
+.card{
+background:#222;
+padding:15px;
+margin:10px;
+border-radius:10px;
+}
+
+.active{
+display:block;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🔥 Treino 30D – Corpo em Casa
+</header>
+
+<div class="section active" id="home">
+<h2>Transforme seu corpo em 30 dias</h2>
+<p>Sem academia • Apenas peso do corpo</p>
+<button onclick="showSection('semana1')">Começar Semana 1</button>
+<button onclick="showSection('alimentacao')">Plano Alimentar</button>
+<button onclick="showSection('bonus')">Bônus</button>
+</div>
+
+<div class="section" id="semana1">
+<h2>Semana 1 - Adaptação</h2>
+<div class="card">
+20 Agachamentos<br>
+10 Flexões<br>
+15 Abdominais<br>
+30s Prancha<br>
+30s Polichinelo<br>
+(3 séries)
+</div>
+<button onclick="showSection('home')">Voltar</button>
+</div>
+
+<div class="section" id="alimentacao">
+<h2>Plano Alimentar Simples</h2>
+<div class="card">
+<b>Café:</b><br>
+Ovos + fruta ou Aveia + banana<br><br>
+<b>Almoço:</b><br>
+Arroz + Frango + Salada<br><br>
+<b>Jantar:</b><br>
+Omelete ou Salada com proteína<br><br>
+Regra: 2L água/dia
+</div>
+<button onclick="showSection('home')">Voltar</button>
+</div>
+
+<div class="section" id="bonus">
+<h2>Bônus</h2>
+<div class="card">
+✔ Lista de compras<br>
+✔ Guia motivacional<br>
+✔ Desafio extra 7 dias
+</div>
+<button onclick="showSection('home')">Voltar</button>
+</div>
+
+<script>
+function showSection(id){
+var sections = document.querySelectorAll('.section');
+sections.forEach(section => section.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
